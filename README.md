@@ -60,9 +60,12 @@ USB routing, PSRAM chip select on GPIO0 or GPIO47). This repository stays as the
 
 The production files for JLCPCB are in the 'production' directory.
 
-pico-stretch.zip is the zipped Gerber files.
+There are two sets, made from the same board. Both have the same parts and the same rotations:
 
-bom.csv and positions.csv are the Bill of materials and placements files respectively.
+- JLCImport set (used for the verified JLC order preview): pico-stretch-gerbers.zip (Gerbers and drill files,
+  also unpacked in gerbers/), pico-stretch-bom.csv and pico-stretch-cpl.csv. pico-stretch-report.txt is
+  JLCImport's check of each part against JLC's own footprint.
+- Fabrication Toolkit set: pico-stretch.zip (Gerbers), bom.csv and positions.csv (BOM and placements).
 
 When ordering:
 
