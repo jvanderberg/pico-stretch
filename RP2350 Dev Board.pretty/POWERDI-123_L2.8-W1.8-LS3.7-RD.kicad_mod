@@ -1,35 +1,13 @@
 (footprint "POWERDI-123_L2.8-W1.8-LS3.7-RD"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 0 0)
+		(at -3.2325 0 0)
 		(layer "F.SilkS")
-		(uuid "80d99bbc-c2cd-49ef-85cf-4dca3ccac691")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Value" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "0d61ffec-af6f-4cb0-9950-c8523dc0913e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(layer "F.Fab")
 		(hide yes)
-		(uuid "a7dc0f6a-9935-40a9-b105-8680805b1a58")
+		(uuid "8ace9db9-e09e-4f10-8947-62faadb49496")
 		(effects
 			(font
 				(size 1 1)
@@ -37,11 +15,22 @@
 			)
 		)
 	)
-	(property "Description" ""
+	(property "Value" "POWERDI-123_L2.8-W1.8-LS3.7-RD"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f67b3140-3013-4f30-9516-1e3a6de3b6f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_DIODES_DFLS130L-7_DFLS130L-7_C110493.html"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "403919a3-cd1e-4de6-9bfc-e130b5e1b713")
+		(uuid "87dabbe8-3fb1-44e0-a000-1627f98c392f")
 		(effects
 			(font
 				(size 1 1)
@@ -49,90 +38,112 @@
 			)
 		)
 	)
-	(property "JLC_3DModel_Q" "0e53da7a2e694895a5226bfe406f5d88"
+	(property "Description" "正向压降(Vf):310mV@1A;直流反向耐压(Vr):30V;平均整流电流(Io):1A;"
 		(at 0 0 0)
-		(layer "Cmts.User")
+		(layer "F.Fab")
 		(hide yes)
-		(uuid "6faad6de-4141-46b3-9417-67066f988d62")
+		(uuid "5dd0f0ee-9aa6-43ad-8fde-2b6acc9eb603")
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
 	)
-	(property "JLC_3D_Size" "3.7 1.8"
+	(property "Manufacturer Part" "DFLS130L-7"
 		(at 0 0 0)
-		(layer "Cmts.User")
+		(unlocked yes)
+		(layer "F.Fab")
 		(hide yes)
-		(uuid "824ae73a-c7bb-4fb5-bb23-498a278c34ba")
+		(uuid "161668b5-1162-49c3-aead-ded92c5958af")
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1 1)
 				(thickness 0.15)
 			)
 		)
 	)
-	(fp_line
-		(start -2 -1)
-		(end -2 -0.9135)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "Manufacturer" "DIODES(美台)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7d895a40-291c-4a2d-af6f-be91abbe064d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "0aa92bf6-8086-447a-8890-51ce3cc1770f")
 	)
-	(fp_line
-		(start -2 0.9135)
-		(end -2 1)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "Supplier Part" "C110493"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7df8f1fc-7f8d-4bdf-8480-26df686015e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "b8e3d705-517b-479f-870f-bd697295429e")
 	)
-	(fp_line
-		(start -2 1)
-		(end 1.2 1)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c902b3ed-6a8b-42bc-9707-f4dcf3002297")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "726647e1-51bc-4f96-b744-76b50a448db8")
 	)
-	(fp_line
-		(start 1.1975 -1)
-		(end -2.0025 -1)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "LCSC Part Name" "电压:30V 电流:1A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "773912b6-3fb6-437d-adc5-83cd039c386d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "16b68847-e2d4-4d7d-b3fb-2e8d482a435a")
 	)
-	(fp_line
-		(start 1.2 -1)
-		(end 1.2 -0.9135)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "LCSC" "C110493"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "570b8372-74e3-45a7-89fb-74d5d8c131f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "660285d5-b560-4246-a6f7-664f45117af5")
 	)
-	(fp_line
-		(start 1.2 0.9135)
-		(end 1.2 1)
-		(stroke
-			(width 0.12)
-			(type default)
+	(property "LCSC Part" "C110493"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e28a28aa-0a62-4ba1-8af8-01f710a0a73c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
-		(layer "F.SilkS")
-		(uuid "6c7819d0-fb78-49c8-af0c-e7058c44009d")
 	)
+	(sheetname "/")
+	(sheetfile "pico-stretch.kicad_sch")
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_poly
 		(pts
 			(xy -1.57 -0.13) (xy -0.63 -0.13) (xy -0.63 0.13) (xy -1.57 0.13)
@@ -143,7 +154,7 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "076516a3-f0eb-436e-b7aa-40ee8be065c0")
+		(uuid "73d494f4-ffbd-47a7-9a62-2ca831e2f812")
 	)
 	(fp_poly
 		(pts
@@ -155,7 +166,7 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "9979483d-daf3-4a04-b973-9781a9703b75")
+		(uuid "869e9dbb-c833-4778-8e1a-1e9332ee20ed")
 	)
 	(fp_poly
 		(pts
@@ -167,7 +178,7 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "b4586c88-1f05-481b-941f-24293d8a335c")
+		(uuid "e44a0f00-43f0-4378-a233-9909687a4ed4")
 	)
 	(fp_poly
 		(pts
@@ -179,7 +190,7 @@
 		)
 		(fill yes)
 		(layer "User.1")
-		(uuid "e205c99d-2bd8-48b1-a289-0cec20667390")
+		(uuid "de4e3bba-5d3d-42c6-b96b-ec41523d3130")
 	)
 	(fp_poly
 		(pts
@@ -192,7 +203,7 @@
 		)
 		(fill yes)
 		(layer "User.1")
-		(uuid "66503ce2-ac79-4924-88fa-33e257ae8c66")
+		(uuid "b85cb102-deeb-4611-8f9f-4824382b061e")
 	)
 	(fp_line
 		(start -1.7505 -0.875)
@@ -202,7 +213,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "29ec5507-40c6-43cf-a01e-f625c9cddc15")
+		(uuid "8e354fd6-dcf9-4ac8-b743-0ea04fb27952")
 	)
 	(fp_line
 		(start -1.7505 0.905)
@@ -212,7 +223,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "67d694bb-6bde-4c9a-a994-6d914b4bf944")
+		(uuid "11d0406c-fe81-40b3-87a9-4fb9af4ca19a")
 	)
 	(fp_line
 		(start 1.0495 -0.875)
@@ -222,7 +233,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "fdaf565a-bf5a-4c4d-b5d5-a408ab034f57")
+		(uuid "cd62af02-e65c-4572-8941-c117cbfcab25")
 	)
 	(fp_line
 		(start 1.0495 0.905)
@@ -232,7 +243,7 @@
 			(type default)
 		)
 		(layer "User.2")
-		(uuid "2b140bcb-fd4c-40df-b3e1-3307e3ec12e6")
+		(uuid "18b36835-02f8-4d77-b8f9-a7d014904912")
 	)
 	(fp_poly
 		(pts
@@ -245,22 +256,22 @@
 		)
 		(fill yes)
 		(layer "User.3")
-		(uuid "b5f2e8ba-1720-42ce-95d1-38af9b5eaf02")
+		(uuid "01d3eb24-d913-43c7-b2ba-c9642e10fcc9")
 	)
 	(pad "1" smd rect
 		(at -1.1875 0 180)
 		(size 2.4 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "36e08a42-c9f7-4749-893e-4c764a31d2de")
+		(uuid "7a4dfb1a-6219-4aa4-b394-02d738146338")
 	)
 	(pad "2" smd rect
 		(at 1.1875 0 180)
 		(size 1.05 1.5)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "ec9a3cbd-2ac2-406e-b5cf-290b3e3c5a8f")
+		(uuid "c24e3b72-c8e3-46ac-b2fe-4c851264c485")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/POWERDI-123_L2.8-W1.8-H1.0-LS3.7.step"
+	(model "${KIPRJMOD}/EasyEDA.pretty/EasyEDA.3dshapes/POWERDI-123_L2.8-W1.8-H1.0-LS3.7.wrl"
 		(offset
 			(xyz -0.35 0 0)
 		)

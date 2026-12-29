@@ -9,62 +9,75 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "U"
-			(at -16.256 14.986 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "<value>"
-			(at 12.954 -15.494 0)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U5"
+			(at 0 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Value" "RPI Radio Module 2"
+			(at 0 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom:rpi_rmc20452t"
 			(at -1.27 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at -1.27 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at -1.27 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "ki_fp_filters" "Connector*:*_1x??_*"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "RPI_RMC20452T_1_0"
 			(pin output line
-				(at -19.05 -2.54 0)
+				(at -19.05 3.81 0)
 				(length 2.54)
 				(name "DO"
 					(effects
@@ -82,7 +95,7 @@
 				)
 			)
 			(pin power_in line
-				(at -19.05 -5.08 0)
+				(at 1.27 -21.59 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -99,8 +112,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -7.62 -16.51 90)
+			(pin no_connect line
+				(at 6.35 -21.59 90)
 				(length 2.54)
 				(name "GPIO0"
 					(effects
@@ -118,7 +131,7 @@
 				)
 			)
 			(pin input line
-				(at -5.08 -16.51 90)
+				(at 22.86 2.54 180)
 				(length 2.54)
 				(name "CS"
 					(effects
@@ -136,7 +149,7 @@
 				)
 			)
 			(pin output line
-				(at -2.54 -16.51 90)
+				(at -19.05 -3.81 0)
 				(length 2.54)
 				(name "nIRQ"
 					(effects
@@ -154,7 +167,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -16.51 90)
+				(at -6.35 -21.59 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -172,7 +185,7 @@
 				)
 			)
 			(pin input line
-				(at 2.54 -16.51 90)
+				(at -19.05 -8.89 0)
 				(length 2.54)
 				(name "WL_ON"
 					(effects
@@ -190,7 +203,7 @@
 				)
 			)
 			(pin input line
-				(at 5.08 -16.51 90)
+				(at -19.05 -11.43 0)
 				(length 2.54)
 				(name "BT_ON"
 					(effects
@@ -208,7 +221,7 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 -16.51 90)
+				(at 22.86 8.89 180)
 				(length 2.54)
 				(name "VDDIO"
 					(effects
@@ -226,79 +239,7 @@
 				)
 			)
 			(pin power_in line
-				(at 19.05 10.16 180)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 19.05 2.54 180)
-				(length 2.54)
-				(name "GPIO1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 19.05 0 180)
-				(length 2.54)
-				(name "GPIO2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "17"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 19.05 -2.54 180)
-				(length 2.54)
-				(name "VIN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 19.05 -5.08 180)
+				(at -3.81 -21.59 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -315,11 +256,83 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 22.86 11.43 180)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 11.43 -21.59 90)
+				(length 2.54)
+				(name "GPIO2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 8.89 -21.59 90)
+				(length 2.54)
+				(name "GPIO1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -11.43 -21.59 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
 		(symbol "RPI_RMC20452T_1_1"
 			(rectangle
 				(start -16.51 13.97)
-				(end 16.51 -13.97)
+				(end 20.32 -19.05)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -329,7 +342,7 @@
 				)
 			)
 			(pin power_in line
-				(at -19.05 10.16 0)
+				(at -8.89 -21.59 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -347,7 +360,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -19.05 7.62 0)
+				(at 13.97 -21.59 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -365,7 +378,7 @@
 				)
 			)
 			(pin input line
-				(at -19.05 5.08 0)
+				(at 22.86 -6.35 180)
 				(length 2.54)
 				(name "SCLK"
 					(effects
@@ -383,7 +396,7 @@
 				)
 			)
 			(pin power_in line
-				(at -19.05 2.54 0)
+				(at -1.27 -21.59 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -401,7 +414,7 @@
 				)
 			)
 			(pin input line
-				(at -19.05 0 0)
+				(at -19.05 11.43 0)
 				(length 2.54)
 				(name "DI"
 					(effects
@@ -419,25 +432,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 19.05 7.62 180)
-				(length 2.54)
-				(name "NC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 19.05 5.08 180)
+				(at 16.51 -21.59 90)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -447,6 +442,24 @@
 					)
 				)
 				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 19.05 -21.59 90)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
