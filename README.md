@@ -14,6 +14,8 @@ It follows the original footprint of the RP2040 dev board, but adds 12 pins on e
 - USB-C connector with ESD protection.
 - 16 MB QSPI flash (Winbond W25Q128JV).
 - Footprint for optional 8 MB or 16 MB QSPI PSRAM (see [PSRAM (U6)](#psram-u6)).
+- Footprint for an optional Raspberry Pi RM2 radio module (Wi-Fi and Bluetooth, U5), wired like the Pico 2 W:
+  GPIO23 (WL_ON, through JP3), GPIO24 (data), GPIO25 (CS, through JP2) and GPIO29 (clock).
 - BOOT and RESET buttons, and an SWD header (SWCLK, GND, SWDIO).
 
 Pinout:
