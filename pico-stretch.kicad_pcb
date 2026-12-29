@@ -4554,7 +4554,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "4.7uF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "6f278c03-5584-4cbd-aeb0-d3120c91974b")
@@ -4565,7 +4565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B472K500NT_C53987.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A475KO8NNNC_C19666.pdf"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4578,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 4.7nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4591,7 +4591,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53987"
+		(property "LCSC" "C19666"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4604,7 +4604,7 @@
 				)
 			)
 		)
-		(property "Stock" "745383"
+		(property "Stock" "2307833"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4617,7 +4617,7 @@
 				)
 			)
 		)
-		(property "Price" "0.006USD"
+		(property "Price" "0.014USD"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4695,7 +4695,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH(Guangdong Fenghua Advanced Tech)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4708,7 +4708,7 @@
 				)
 			)
 		)
-		(property "Part" "0603B472K500NT"
+		(property "Part" "CL10A475KO8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4721,7 +4721,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "16V"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4747,7 +4747,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "4.7nF"
+		(property "Capacitance" "4.7uF"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
+		(property "Temperature Coefficient" "X5R"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6996,6 +6996,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4238ea1-58da-4fb4-a62b-4cdc3fc94f13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Supplier" "LCSC"
 			(at 0 0 270)
 			(unlocked yes)
@@ -7881,6 +7894,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4d8ca6f-6b12-4e8e-b2ad-7782308e30ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8789c7ef-1839-4ab0-a74e-bd16dea57f4b")
 			(effects
 				(font
 					(size 1 1)
@@ -10349,6 +10375,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d3a45d65-5394-4d18-a36d-485a5c820515")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b48bfbe-df67-428c-a027-ad492f455cc9")
 			(effects
 				(font
 					(size 1 1)
@@ -21165,6 +21204,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "671c7c26-e495-4223-b46f-17bf27e6ff8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Supplier" "LCSC"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22494,7 +22546,7 @@
 				)
 			)
 		)
-		(property "Value" "ESP-PSRAM32"
+		(property "Value" "APS6404L-3SQR"
 			(at 0 3.4 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22506,7 +22558,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp-psram32_datasheet_en.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5333729.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22518,7 +22570,7 @@
 				)
 			)
 		)
-		(property "Description" "32 Mbit serial pseudo SRAM device organized as 4Mx8 bits, 1.8 VCC, SOIC8 (SOP8)"
+		(property "Description" "64 Mbit QSPI PSRAM, 2.7-3.6 V, SOP-8 150 mil (AP Memory APS6404L-3SQR-SN). Same pinout as ESP-PSRAM64H."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22530,11 +22582,35 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "270"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e61dc346-86cd-497e-b4c5-88a482703262")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C5333729"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "576cad1d-5132-46ff-b706-8b1803e7e653")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm?P1.27mm*")
 		(path "/c14808b0-d17a-43c2-9e1d-8b148ce9e765")
 		(sheetname "/")
 		(sheetfile "pico-stretch.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(fp_line
 			(start 0 2.56)
 			(end 1.95 2.56)
@@ -45830,7 +45906,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "47A0"
+	(gr_text "47A7"
 		(at 162.03 96.67 90)
 		(layer "F.SilkS")
 		(uuid "2da5849f-d235-4ad5-94c1-be52eb338bab")
@@ -45866,7 +45942,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "41A6"
+	(gr_text "41A1"
 		(at 177.341936 96.62 90)
 		(layer "F.SilkS")
 		(uuid "3abe54d3-eb9a-4fb1-bdee-b25b77452cc8")
@@ -45950,7 +46026,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "42A5"
+	(gr_text "42A2"
 		(at 174.799678 96.64 90)
 		(layer "F.SilkS")
 		(uuid "5057217a-b055-4c78-a10f-6d8b1d89ca1a")
@@ -45986,7 +46062,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "43A4"
+	(gr_text "43A3"
 		(at 172.25 96.69 90)
 		(layer "F.SilkS")
 		(uuid "68051e73-2f4e-4756-b26b-4f0bbc3a1900")
@@ -46397,7 +46473,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "46A1"
+	(gr_text "46A6"
 		(at 164.59 96.69 90)
 		(layer "F.SilkS")
 		(uuid "e1a03a96-82cb-4f05-a0b9-30606c0605d9")

@@ -36646,6 +36646,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 209.55 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Supplier" "LCSC"
 			(at 209.55 87.63 0)
 			(effects
@@ -37406,6 +37415,15 @@
 			)
 		)
 		(property "Supplier Part" "C1525"
+			(at 127 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 127 83.82 0)
 			(effects
 				(font
@@ -39979,7 +39997,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0603,4.7nF")
+		(lib_id "PCM_JLCPCB-Capacitors:0603,4.7uF")
 		(at 325.12 276.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -39997,7 +40015,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "4.7uF"
 			(at 327.66 276.86 0)
 			(effects
 				(font
@@ -40015,7 +40033,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B472K500NT_C53987.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A475KO8NNNC_C19666.pdf"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40024,7 +40042,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "50V 4.7nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40033,7 +40051,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C53987"
+		(property "LCSC" "C19666"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40042,7 +40060,7 @@
 				(hide yes)
 			)
 		)
-		(property "Stock" "745383"
+		(property "Stock" "2307833"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40051,7 +40069,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price" "0.006USD"
+		(property "Price" "0.014USD"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40105,7 +40123,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "FH(Guangdong Fenghua Advanced Tech)"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40114,7 +40132,7 @@
 				(hide yes)
 			)
 		)
-		(property "Part" "0603B472K500NT"
+		(property "Part" "CL10A475KO8NNNC"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40123,7 +40141,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "16V"
 			(at 327.66 279.4 0)
 			(effects
 				(font
@@ -40141,7 +40159,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "4.7nF"
+		(property "Capacitance" "4.7uF"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40150,7 +40168,7 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
+		(property "Temperature Coefficient" "X5R"
 			(at 325.12 276.86 0)
 			(effects
 				(font
@@ -40500,6 +40518,15 @@
 			)
 		)
 		(property "Supplier Part" "C1525"
+			(at 214.63 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 214.63 87.63 0)
 			(effects
 				(font
@@ -45283,7 +45310,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c14808b0-d17a-43c2-9e1d-8b148ce9e765")
 		(property "Reference" "U6"
@@ -45294,7 +45321,7 @@
 				)
 			)
 		)
-		(property "Value" "ESP-PSRAM32"
+		(property "Value" "APS6404L-3SQR"
 			(at 54.61 298.45 90)
 			(effects
 				(font
@@ -45311,7 +45338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp-psram32_datasheet_en.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5333729.html"
 			(at 67.31 298.45 0)
 			(effects
 				(font
@@ -45320,7 +45347,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "32 Mbit serial pseudo SRAM device organized as 4Mx8 bits, 1.8 VCC, SOIC8 (SOP8)"
+		(property "Description" "64 Mbit QSPI PSRAM, 2.7-3.6 V, SOP-8 150 mil (AP Memory APS6404L-3SQR-SN). Same pinout as ESP-PSRAM64H."
+			(at 54.61 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "FT Rotation Offset" "270"
+			(at 54.61 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5333729"
 			(at 54.61 308.61 0)
 			(effects
 				(font
@@ -47534,6 +47579,15 @@
 			)
 		)
 		(property "Supplier Part" "C1525"
+			(at 219.71 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 219.71 87.63 0)
 			(effects
 				(font
