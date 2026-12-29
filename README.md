@@ -47,7 +47,7 @@ U6 is an 8 MB QSPI PSRAM: AP Memory APS6404L-3SQR-SN, LCSC [C5333729](https://ww
 (3.3 V, SOP-8 150 mil). Espressif ESP-PSRAM64H and ISSI IS66WVS16M8FBLL-104NLI (16 MB) use the same pinout and
 also work. Do not fit ESP-PSRAM32: it is a 1.8 V part (earlier versions of the BOM named it by mistake).
 
-U6 is optional and marked DNP, so it is not in bom.csv or positions.csv. Solder it yourself, or clear DNP on U6
+U6 is optional and marked DNP, so it is not in the BOM or placement files. Solder it yourself, or clear DNP on U6
 and regenerate the production files to have JLC fit it. Close JP1 to connect its chip select to GPIO0 (GPIO0
 is then no longer free for UART0 TX).
 
@@ -60,12 +60,12 @@ USB routing, PSRAM chip select on GPIO0 or GPIO47). This repository stays as the
 
 The production files for JLCPCB are in the 'production' directory.
 
-There are two sets, made from the same board. Both have the same parts and the same rotations:
+They are generated with JLCImport:
 
-- JLCImport set (used for the verified JLC order preview): pico-stretch-gerbers.zip (Gerbers and drill files,
-  also unpacked in gerbers/), pico-stretch-bom.csv and pico-stretch-cpl.csv. pico-stretch-report.txt is
-  JLCImport's check of each part against JLC's own footprint.
-- Fabrication Toolkit set: pico-stretch.zip (Gerbers), bom.csv and positions.csv (BOM and placements).
+- pico-stretch-gerbers.zip: Gerbers and drill files (also unpacked in gerbers/).
+- pico-stretch-bom.csv: bill of materials.
+- pico-stretch-cpl.csv: placements.
+- pico-stretch-report.txt: JLCImport's check of each part against JLC's own footprint.
 
 When ordering:
 
@@ -81,6 +81,7 @@ When ordering:
 - U6 is APS6404L-3SQR (C5333729) and marked DNP; the BOM previously named ESP-PSRAM32 (1.8 V) with no part number.
 - C3-C6 now carry their LCSC number (C1525) in the BOM.
 - C24 is 4.7 µF (C19666), matching the other regulator capacitors; it was 4.7 nF.
-- positions.csv rotations for U1, U3 and U4 now match the board (the Fabrication Toolkit's automatic
+- Placement rotations for U1, U3 and U4 now match the board (the Fabrication Toolkit's automatic
   rotation table was adding +90/+180/+270 to these EasyEDA footprints).
+- Production files are now generated with JLCImport instead of the Fabrication Toolkit.
 - Silk ADC labels corrected (GPIO47 = ADC7 ... GPIO41 = ADC1); README pins 60/61 corrected.
