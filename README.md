@@ -4,6 +4,8 @@ This is an RP2350B Dev board that breaks out all 48 GPIO pins.
 
 It follows the original footprint of the RP2040 dev board, but adds 12 pins on each side.
 
+![Pico Stretch 3D render](images/pico-stretch-3d.png)
+
 Pinout:
 
 ```
@@ -45,7 +47,7 @@ Pinout:
 
 U6 is an 8 MB QSPI PSRAM: AP Memory APS6404L-3SQR-SN, LCSC [C5333729](https://www.lcsc.com/product-detail/C5333729.html)
 (3.3 V, SOP-8 150 mil). Espressif ESP-PSRAM64H and ISSI IS66WVS16M8FBLL-104NLI (16 MB) use the same pinout and
-also work. Do not fit ESP-PSRAM32: it is a 1.8 V part (earlier versions of the BOM named it by mistake).
+also work. Do not fit ESP-PSRAM32: it is a 1.8 V part.
 
 U6 is optional and marked DNP, so it is not in the BOM or placement files. Solder it yourself, or clear DNP on U6
 and regenerate the production files to have JLC fit it. Close JP1 to connect its chip select to GPIO0 (GPIO0
@@ -75,13 +77,3 @@ When ordering:
 - L1 (AOTA-B201610S3R3-101-T, C42411119) is often out of stock at JLC: pre-order it into your JLC parts
   library or consign it. Do not substitute another inductor; the RP2350 regulator needs this
   polarity-marked part.
-
-## Changes since the first production files
-
-- U6 is APS6404L-3SQR (C5333729) and marked DNP; the BOM previously named ESP-PSRAM32 (1.8 V) with no part number.
-- C3-C6 now carry their LCSC number (C1525) in the BOM.
-- C24 is 4.7 µF (C19666), matching the other regulator capacitors; it was 4.7 nF.
-- Placement rotations for U1, U3 and U4 now match the board (the Fabrication Toolkit's automatic
-  rotation table was adding +90/+180/+270 to these EasyEDA footprints).
-- Production files are now generated with JLCImport instead of the Fabrication Toolkit.
-- Silk ADC labels corrected (GPIO47 = ADC7 ... GPIO41 = ADC1); README pins 60/61 corrected.
