@@ -6,6 +6,16 @@ It follows the original footprint of the RP2040 dev board, but adds 12 pins on e
 
 ![Pico Stretch 3D render](images/pico-stretch-3d.png)
 
+## Features
+
+- RP2350B with all 48 GPIOs broken out to castellated pins.
+- Raspberry Pi Pico footprint: the first 20 pins on each side match the Pico pinout, followed by 12 extra
+  pins per side.
+- USB-C connector with ESD protection.
+- 16 MB QSPI flash (Winbond W25Q128JV).
+- Footprint for optional 8 MB or 16 MB QSPI PSRAM (see [PSRAM (U6)](#psram-u6)).
+- BOOT and RESET buttons, and an SWD header (SWCLK, GND, SWDIO).
+
 Pinout:
 
 ```
